@@ -24,6 +24,10 @@ Alpha : le dépôt contient la structure, le schéma de données ou les premiers
 
 Rien de tout cela n’est encore implémenté : chaque point est une tâche prête dans `ISSUES_GOOD_FIRST.md`.
 
+## Relation avec ECOGRAMA et Ecoul Spectral
+
+Même domaine, trois projets. [Ecoul Spectral](https://github.com/chiuta/EcoulSpectral) est l’éditeur de spectrogramme fonctionnel en un seul fichier HTML (sélection temps–fréquence, suppression/isolement, réduction du bruit, export WAV). ECOGRAMA et [ecou-spectral-rs](https://github.com/chiuta/ecou-spectral-rs) sont deux débuts natifs en Rust dont le périmètre se recoupe (STFT, sélection de régions, débruitage). Proposition, pas encore tranchée par l’auteur : ECOGRAMA est le cœur DSP et l’éditeur communs ; ecou-spectral-rs ne garde que ce qui lui est propre (greffons comme le débruitage par soustraction spectrale et la détection de voix, et le schéma de données) et dépend du cœur ECOGRAMA au lieu d’écrire sa propre STFT. D’ici là, évitez le travail en double et consultez d’abord l’autre dépôt.
+
 ## Contribuer en 5 minutes
 
 1. Forkez ce dépôt.

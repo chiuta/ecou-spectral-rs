@@ -24,6 +24,10 @@ Alfa: a tároló a szerkezetet, az adatsémát vagy az első példákat és a k�
 
 Ezek közül még semmi sincs megvalósítva: minden pont kész feladat az `ISSUES_GOOD_FIRST.md` fájlban.
 
+## Viszony az ECOGRAMA-hoz és az Ecoul Spectralhoz
+
+Ugyanaz a terület, három projekt. Az [Ecoul Spectral](https://github.com/chiuta/EcoulSpectral) a működő, egyetlen HTML-fájlos spektrogramszerkesztő (idő–frekvencia kijelölés, törlés/izolálás, zajcsökkentés, WAV-exportálás). Az ECOGRAMA és az [ecou-spectral-rs](https://github.com/chiuta/ecou-spectral-rs) két natív Rust-kezdemény átfedő hatókörrel (STFT, régiókijelölés, zajszűrés). Javaslat, amelyről a szerző még nem döntött: az ECOGRAMA a közös DSP-mag és szerkesztő; az ecou-spectral-rs csak a saját specifikus részeit tartja meg (bővítmények, például spektrális kivonásos zajszűrés és hangfelismerés, valamint az adatséma), és a saját STFT helyett az ECOGRAMA magjára épül. A döntésig kerüld a kettős munkát, és előbb nézd meg a másik tárat.
+
 ## Járulj hozzá 5 perc alatt
 
 1. Forkold ezt a tárolót.

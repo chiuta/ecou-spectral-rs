@@ -24,6 +24,10 @@ Alfa: depozitul conține structura, schema de date sau primele exemple și ghidu
 
 Nimic din asta nu este implementat încă: fiecare punct este o sarcină gata pregătită în `ISSUES_GOOD_FIRST.md`.
 
+## Relația cu ECOGRAMA și Ecoul Spectral
+
+Același domeniu, trei proiecte. [Ecoul Spectral](https://github.com/chiuta/EcoulSpectral) este editorul de spectrogramă funcțional, într-un singur fișier HTML (selecție timp–frecvență, ștergere/izolare, reducerea zgomotului, export WAV). ECOGRAMA și [ecou-spectral-rs](https://github.com/chiuta/ecou-spectral-rs) sunt două începuturi native în Rust cu domenii care se suprapun (STFT, selecție de regiuni, reducerea zgomotului). Propunere, nedecisă încă de autor: ECOGRAMA este nucleul DSP și editorul comun; ecou-spectral-rs păstrează doar ce îi este specific (pluginuri precum reducerea zgomotului prin scădere spectrală și detecția vocii, plus schema de date) și depinde de nucleul ECOGRAMA în loc să-și scrie propriul STFT. Până la decizie, evită munca dublă și verifică întâi celălalt depozit.
+
 ## Contribuie în 5 minute
 
 1. Fă fork acestui depozit.

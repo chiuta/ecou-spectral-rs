@@ -24,6 +24,10 @@ Alpha: il repository contiene la struttura, lo schema dati o i primi esempi e le
 
 Nulla di tutto ciò è ancora implementato: ogni voce è un compito pronto in `ISSUES_GOOD_FIRST.md`.
 
+## Relazione con ECOGRAMA ed Ecoul Spectral
+
+Stesso ambito, tre progetti. [Ecoul Spectral](https://github.com/chiuta/EcoulSpectral) è l’editor di spettrogrammi funzionante in un solo file HTML (selezione tempo–frequenza, rimozione/isolamento, riduzione del rumore, esportazione WAV). ECOGRAMA e [ecou-spectral-rs](https://github.com/chiuta/ecou-spectral-rs) sono due inizi nativi in Rust con ambiti sovrapposti (STFT, selezione di regioni, riduzione del rumore). Proposta, non ancora decisa dall’autore: ECOGRAMA è il nucleo DSP e l’editor comuni; ecou-spectral-rs conserva solo ciò che gli è proprio (plug-in come la riduzione del rumore per sottrazione spettrale e il rilevamento della voce, più lo schema dei dati) e dipende dal nucleo ECOGRAMA invece di scrivere una propria STFT. Fino alla decisione, evita il lavoro doppio e controlla prima l’altro repository.
+
 ## Contribuisci in 5 minuti
 
 1. Fai il fork di questo repository.
