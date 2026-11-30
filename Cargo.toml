@@ -6,3 +6,4 @@ license = "MIT"
 authors = ["Alexandru-Ionuț Chiuță (Alexio) <alexio@trom.tf>"]
 
 [dependencies]
+rustfft = "6"
