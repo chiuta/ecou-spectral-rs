@@ -6,6 +6,8 @@ pub trait SpectralPlugin {
     fn process(&self, frames: &mut [Vec<f32>]);
 }
 
+pub mod stft;
+
 /// Example plugin: silences every bin below `threshold`.
 pub struct NoiseGate {
     pub threshold: f32,
