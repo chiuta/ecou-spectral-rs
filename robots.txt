@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ecou-spectral-rs.chiuta.ro/sitemap.xml
