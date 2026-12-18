@@ -49,3 +49,11 @@ If this project is useful, you can [buy me a coffee](https://buymeacoffee.com/ec
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
 Add yourself with `@all-contributors please add @you for data` in your pull request.
+
+## Calitate și securitate
+
+Verificări rulate local (18 dec. 2026):
+
+- cargo fmt --check, cargo clippy --workspace --all-targets -D warnings și cargo test --workspace: ok.
+- `cargo audit`: nerulat (nu este instalat în mediul de verificare); dependențele sunt urmărite prin Dependabot.
+- Raportarea vulnerabilităților: vezi [SECURITY.md](SECURITY.md) (alexio@trom.tf).
