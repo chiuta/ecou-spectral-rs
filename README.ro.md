@@ -35,6 +35,23 @@ Nimic din asta nu este implementat încă: fiecare punct este o sarcină gata pr
 
 Vezi `ISSUES_GOOD_FIRST.md` pentru sarcini gata pregătite.
 
+<!-- fff:quality:start -->
+## Calitate și securitate
+
+**Lighthouse** (2026-12-18; v12.8.2; emulare mobilă, server local fără compresie): performanță 97 · accesibilitate 100 · bune practici 100 · SEO 92.
+
+Scorurile au fost măsurate pe un server local fără compresie; pe alte servere rezultatele pot diferi.
+
+**Pagina de calitate în direct:** adăugați `?calitate` la adresa paginii (sau `#calitate` după ea) pentru a vedea cercurile scorurilor, verificările de performanță măsurate în propriul browser și verificările de securitate (HTTPS, Content-Security-Policy, cookie-uri, gazde ale terților și altele).
+
+- **Content-Security-Policy:** pagina declară o politică strictă pentru scripturi, care nu permite nici `unsafe-inline`, nici `unsafe-eval`.
+- **Nicio conexiune externă declarată:** pagina nu declară nicio gazdă către care să se conecteze (egress: none).
+- **Raportarea vulnerabilităților:** vezi `SECURITY.md`.
+- **Actualizări ale dependențelor:** Dependabot este activat (`.github/dependabot.yml`).
+
+Detaliile ultimelor verificări (formatare, linting, teste, audit al dependențelor) se găsesc în README-ul principal.
+<!-- fff:quality:end -->
+
 ## Licență
 
 Cod: Apache-2.0. Datele contribuite: indică sursa; sunt publicate sub aceeași licență, dacă fișierul nu spune altfel.

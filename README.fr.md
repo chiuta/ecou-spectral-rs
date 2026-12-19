@@ -35,6 +35,23 @@ Rien de tout cela n’est encore implémenté : chaque point est une tâche prê
 
 Voir `ISSUES_GOOD_FIRST.md` pour des tâches toutes prêtes.
 
+<!-- fff:quality:start -->
+## Qualité et sécurité
+
+**Lighthouse** (2026-12-18 ; v12.8.2 ; émulation mobile, serveur local sans compression) : performance 97 · accessibilité 100 · bonnes pratiques 100 · SEO 92.
+
+Les scores ont été mesurés sur un serveur local sans compression ; sur d'autres hébergements, les résultats peuvent différer.
+
+**Page qualité en direct :** ajoutez `?calitate` à l'adresse de la page (ou `#calitate` après celle-ci) pour voir les cercles de score, les contrôles de performance mesurés dans votre propre navigateur et les contrôles de sécurité (HTTPS, Content-Security-Policy, cookies, hôtes tiers et plus encore).
+
+- **Content-Security-Policy :** la page déclare une politique stricte pour les scripts, qui n'autorise ni `unsafe-inline` ni `unsafe-eval`.
+- **Aucune connexion externe déclarée :** la page ne déclare aucun hôte sortant (egress: none).
+- **Signalement des vulnérabilités :** voir `SECURITY.md`.
+- **Mises à jour des dépendances :** Dependabot est activé (`.github/dependabot.yml`).
+
+Le détail des derniers contrôles (formatage, linting, tests, audit des dépendances) figure dans le README principal.
+<!-- fff:quality:end -->
+
 ## Licence
 
 Code : Apache-2.0. Données contribuées : indiquez la source ; elles sont publiées sous la même licence sauf mention contraire.
