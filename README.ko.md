@@ -2,13 +2,15 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [日本語](README.ja.md) · **한국어** · [中文](README.zh.md)
 
-버전: 0.1.0 · 마지막 업데이트: 2026-11-22
+버전: 0.1.1 · 마지막 업데이트: 2026-12-26
 
 🌐 https://ecou-spectral-rs.chiuta.ro
 
 > 노이즈 감소와 음성 감지 플러그인을 갖춘, Rust로 만든 네이티브 스펙트로그램 편집기입니다.
 
 Trade-free: 추적 없음, 광고 없음, 계정 없음, 오프라인에서 작동합니다.
+
+새 버전 확인은 수동으로만 합니다. `cargo run -- check-update` 명령은 api.github.com에 접속하며, 상대방은 사용자의 IP 주소를 보게 됩니다. 자동으로 실행되지 않으며 아무것도 내려받거나 설치하지 않습니다(`curl` 필요).
 
 ## 상태
 

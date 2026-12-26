@@ -2,13 +2,15 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · **Ελληνικά** · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh.md)
 
-Έκδοση: 0.1.0 · Τελευταία ενημέρωση: 2026-11-22
+Έκδοση: 0.1.1 · Τελευταία ενημέρωση: 2026-12-26
 
 🌐 https://ecou-spectral-rs.chiuta.ro
 
 > Ένας εγγενής επεξεργαστής φασματογραφημάτων σε Rust με πρόσθετα για μείωση θορύβου και ανίχνευση φωνής.
 
 Trade-free: χωρίς παρακολούθηση, χωρίς διαφημίσεις, χωρίς λογαριασμούς, λειτουργεί χωρίς σύνδεση.
+
+Ο έλεγχος για νέα έκδοση γίνεται μόνο χειροκίνητα: το `cargo run -- check-update` επικοινωνεί με το api.github.com, το οποίο βλέπει τη διεύθυνση IP σας· δεν εκτελείται ποτέ από μόνο του και δεν κατεβάζει ούτε εγκαθιστά τίποτα (χρειάζεται `curl`).
 
 ## Κατάσταση
 

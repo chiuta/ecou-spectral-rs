@@ -6,10 +6,13 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · [SemVer](htt
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-26
+
 ### Changed
 - Published page: canonical address, sharing tags (Open Graph, Twitter card), structured data (JSON-LD), a referrer policy, `robots.txt` and `sitemap.xml`.
 
 ### Added
+- Manual update check: `check-update` (or `update`) asks api.github.com whether a newer version exists, after saying that GitHub will see your IP address. It runs only when you type it and downloads or installs nothing (it uses the system `curl`).
 - ISSUES_GOOD_FIRST and CODE_OF_CONDUCT translated into all eight languages.
 - README in English, Romanian, French, Italian, Spanish, Portuguese, German and Hungarian: status and planned scope sections (derived from `ISSUES_GOOD_FIRST.md`).
 

@@ -2,13 +2,15 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · **Русиньскый язык** · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh.md)
 
-Верзія: 0.1.0 · Послїдня актуалізація: 2026-11-22
+Верзія: 0.1.1 · Послїдня актуалізація: 2026-12-26
 
 🌐 https://ecou-spectral-rs.chiuta.ro
 
 > Нативный редактор спектрограм у Rust з плаґінами про зменшіня шуму і детекцію голосу.
 
 Trade-free: без слїдованя, без рекламы, без акаунтів, робить офлайн.
+
+Перевірка новой верзії є лем ручна: `cargo run -- check-update` ся обертать на api.github.com, котрый видить вашу IP-адресу; сама ся нигда не спущать, ничого не стягує і не інсталує (треба `curl`).
 
 ## Статус
 

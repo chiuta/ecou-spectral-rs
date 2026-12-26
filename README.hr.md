@@ -2,13 +2,15 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · **Hrvatski** · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh.md)
 
-Verzija: 0.1.0 · Zadnje ažuriranje: 2026-11-22
+Verzija: 0.1.1 · Zadnje ažuriranje: 2026-12-26
 
 🌐 https://ecou-spectral-rs.chiuta.ro
 
 > Izvorni uređivač spektrograma u Rustu s dodacima za smanjenje šuma i otkrivanje glasa.
 
 Trade-free: bez praćenja, bez oglasa, bez računa, radi izvan mreže.
+
+Provjera nove verzije samo je ručna: `cargo run -- check-update` kontaktira api.github.com, koji vidi vašu IP adresu; nikada se ne pokreće sama i ništa ne preuzima niti instalira (potreban je `curl`).
 
 ## Status
 

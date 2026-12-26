@@ -2,13 +2,15 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · **Български** · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh.md)
 
-Версия: 0.1.0 · Последна промяна: 2026-11-22
+Версия: 0.1.1 · Последна промяна: 2026-12-26
 
 🌐 https://ecou-spectral-rs.chiuta.ro
 
 > Нативен редактор на спектрограми на Rust с приставки за намаляване на шума и откриване на глас.
 
 Trade-free: без проследяване, без реклами, без акаунти, работи офлайн.
+
+Проверката за нова версия е само ръчна: `cargo run -- check-update` се свързва с api.github.com, който вижда вашия IP адрес; тя никога не се стартира сама и не изтегля и не инсталира нищо (нужен е `curl`).
 
 ## Състояние
 

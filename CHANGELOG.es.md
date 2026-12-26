@@ -6,7 +6,10 @@ Formato: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · [SemVer](ht
 
 ## [Sin publicar]
 
+## [0.1.1] - 2026-12-26
+
 ### Añadido
+- Comprobación manual de versiones nuevas: `check-update` (o `update`) pregunta a api.github.com si hay una, tras avisar de que GitHub verá tu dirección IP. Solo se ejecuta cuando la pides y no descarga ni instala nada (usa el `curl` del sistema).
 - ISSUES_GOOD_FIRST y CODE_OF_CONDUCT traducidos a los ocho idiomas.
 - README en inglés, rumano, francés, italiano, español, portugués, alemán y húngaro: secciones de estado y de alcance previsto (derivadas de `ISSUES_GOOD_FIRST.md`).
 

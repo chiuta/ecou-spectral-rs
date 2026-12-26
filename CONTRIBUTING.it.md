@@ -2,7 +2,7 @@
 
 [English](CONTRIBUTING.md) · [Română](CONTRIBUTING.ro.md) · [Français](CONTRIBUTING.fr.md) · **Italiano** · [Español](CONTRIBUTING.es.md) · [Português](CONTRIBUTING.pt.md) · [Deutsch](CONTRIBUTING.de.md) · [Magyar](CONTRIBUTING.hu.md)
 
-Versione: 0.1.0 · Ultimo aggiornamento: 2026-11-13
+Versione: 0.1.1 · Ultimo aggiornamento: 2026-12-26
 
 1. Fai il fork di questo repository.
 2. Copia `data/plugins/example.json` in `data/plugins/` e modificalo.

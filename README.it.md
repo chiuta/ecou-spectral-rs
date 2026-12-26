@@ -2,13 +2,15 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh.md)
 
-Versione: 0.1.0 · Ultimo aggiornamento: 2026-11-22
+Versione: 0.1.1 · Ultimo aggiornamento: 2026-12-26
 
 🌐 https://ecou-spectral-rs.chiuta.ro
 
 > Editor nativo di spettrogrammi in Rust, con plugin per riduzione del rumore e rilevamento vocale.
 
 Trade-free: nessun tracciamento, nessuna pubblicità, nessun account, funziona offline.
+
+Il controllo di una nuova versione è solo manuale: `cargo run -- check-update` contatta api.github.com, che vede il tuo indirizzo IP; non parte mai da solo, non scarica e non installa nulla (richiede `curl`).
 
 ## Stato
 

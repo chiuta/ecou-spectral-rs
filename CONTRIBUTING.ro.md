@@ -2,7 +2,7 @@
 
 [English](CONTRIBUTING.md) · **Română** · [Français](CONTRIBUTING.fr.md) · [Italiano](CONTRIBUTING.it.md) · [Español](CONTRIBUTING.es.md) · [Português](CONTRIBUTING.pt.md) · [Deutsch](CONTRIBUTING.de.md) · [Magyar](CONTRIBUTING.hu.md)
 
-Versiune: 0.1.0 · Ultima actualizare: 2026-11-13
+Versiune: 0.1.1 · Ultima actualizare: 2026-12-26
 
 1. Fă fork acestui depozit.
 2. Copiază `data/plugins/example.json` în `data/plugins/` și editează-l.

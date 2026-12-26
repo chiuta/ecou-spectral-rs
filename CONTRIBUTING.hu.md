@@ -2,7 +2,7 @@
 
 [English](CONTRIBUTING.md) · [Română](CONTRIBUTING.ro.md) · [Français](CONTRIBUTING.fr.md) · [Italiano](CONTRIBUTING.it.md) · [Español](CONTRIBUTING.es.md) · [Português](CONTRIBUTING.pt.md) · [Deutsch](CONTRIBUTING.de.md) · **Magyar**
 
-Verzió: 0.1.0 · Utolsó frissítés: 2026-11-13
+Verzió: 0.1.1 · Utolsó frissítés: 2026-12-26
 
 1. Forkold ezt a tárolót.
 2. Másold a `data/plugins/example.json` fájlt a `data/plugins/` mappába, és szerkeszd.

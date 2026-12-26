@@ -2,13 +2,15 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · **Հայերեն** · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh.md)
 
-Տարբերակ՝ 0.1.0 · Վերջին թարմացում՝ 2026-11-22
+Տարբերակ՝ 0.1.1 · Վերջին թարմացում՝ 2026-12-26
 
 🌐 https://ecou-spectral-rs.chiuta.ro
 
 > Rust-ով գրված բնիկ սպեկտրոգրամների խմբագիր՝ աղմուկի նվազեցման և ձայնի հայտնաբերման պլագիններով։
 
 Trade-free՝ առանց հետևման, առանց գովազդի, առանց հաշիվների, աշխատում է օֆլայն։
+
+Նոր տարբերակի ստուգումը միայն ձեռքով է՝ `cargo run -- check-update` հրամանը կապվում է api.github.com-ի հետ, որը տեսնում է ձեր IP հասցեն. այն երբեք ինքնուրույն չի գործարկվում, ոչինչ չի ներբեռնում և չի տեղադրում (պահանջում է `curl`)։
 
 ## Կարգավիճակ
 

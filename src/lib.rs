@@ -1,6 +1,9 @@
 //! Plugin contract: a plugin transforms a spectrogram in place.
 //! `frames[t][f]` is the magnitude at time frame `t`, frequency bin `f`.
 
+mod json;
+pub mod update;
+
 pub trait SpectralPlugin {
     fn id(&self) -> &str;
     fn process(&self, frames: &mut [Vec<f32>]);

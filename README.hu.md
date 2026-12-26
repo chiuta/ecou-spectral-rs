@@ -2,13 +2,15 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar** · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh.md)
 
-Verzió: 0.1.0 · Utolsó frissítés: 2026-11-22
+Verzió: 0.1.1 · Utolsó frissítés: 2026-12-26
 
 🌐 https://ecou-spectral-rs.chiuta.ro
 
 > Natív Rust spektrogramszerkesztő zajcsökkentő és hangdetektáló bővítményekkel.
 
 Trade-free: nincs követés, nincs reklám, nincs fiók, offline is működik.
+
+Az új verzió keresése csak kézi: a `cargo run -- check-update` az api.github.com címhez kapcsolódik, amely látja az IP-címedet; magától soha nem indul el, semmit nem tölt le és nem telepít (`curl` szükséges hozzá).
 
 ## Állapot
 

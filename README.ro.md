@@ -2,13 +2,15 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh.md)
 
-Versiune: 0.1.0 · Ultima actualizare: 2026-11-22
+Versiune: 0.1.1 · Ultima actualizare: 2026-12-26
 
 🌐 https://ecou-spectral-rs.chiuta.ro
 
 > Editor nativ de spectrograme în Rust, cu pluginuri pentru reducerea zgomotului și detecția vocii.
 
 Fără comerț (trade-free): fără urmărire, fără reclame, fără conturi, funcționează offline.
+
+Verificarea de versiune nouă este doar manuală: `cargo run -- check-update` contactează api.github.com, care vede adresa ta IP; nu pornește niciodată singură, nu descarcă și nu instalează nimic (are nevoie de `curl`).
 
 ## Stare
 

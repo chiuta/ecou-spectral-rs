@@ -2,13 +2,15 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **中文**
 
-版本：0.1.0 · 最后更新：2026-11-22
+版本：0.1.1 · 最后更新：2026-12-26
 
 🌐 https://ecou-spectral-rs.chiuta.ro
 
 > 一款用 Rust 编写的原生频谱图编辑器，带有降噪和语音检测插件。
 
 Trade-free：无跟踪、无广告、无需账号，可离线使用。
+
+仅支持手动检查新版本：`cargo run -- check-update` 会连接 api.github.com，对方能看到你的 IP 地址；它绝不会自行运行，也不下载或安装任何内容（需要 `curl`）。
 
 ## 状态
 
